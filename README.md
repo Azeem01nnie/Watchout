@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Watch Out - Door & Camera Monitoring App
 
 A real-time door and camera monitoring mobile application built with React Native and Expo, powered by Supabase for backend and database services.
@@ -243,3 +244,6 @@ EXPO_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
 ---
 
 **Built with Expo + React Native + Supabase**
+=======
+# Watchout
+>>>>>>> d2ed0899254aeee8d4bdeefbaf2c4a828cf0f1f3
