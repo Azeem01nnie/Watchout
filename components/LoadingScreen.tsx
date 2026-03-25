@@ -1,6 +1,6 @@
+import { Activity, Eye, Lock, Shield } from 'lucide-react-native';
 import React, { useEffect, useRef } from 'react';
-import { View, Text, StyleSheet, Animated, Easing } from 'react-native';
-import { Activity, Shield, Lock, Eye } from 'lucide-react-native';
+import { Animated, Easing, StyleSheet, Text, View } from 'react-native';
 
 interface LoadingScreenProps {
   message?: string;

@@ -681,9 +681,9 @@ const styles = StyleSheet.create({
     color: '#e2e8f0',
   },
   eventIconContainer: {
-    padding: 8,
+    padding: 10,
     backgroundColor: '#1e293b',
-    borderRadius: 8,
+    borderRadius: 12,
     marginRight: 12,
   },
   eventInfo: {
